@@ -159,7 +159,7 @@ msgstr ""
 
 #. placeholder {0}: convo.details.memberCount
 #: src/components/dialogs/SearchablePeopleList.tsx:580
-#: src/components/dms/InitiateChatFlow.tsx:1071
+#: src/components/dms/InitiateChatFlow.tsx:1074
 msgid "{0, plural, one {# member} other {# members}}"
 msgstr "{0, plural, one {# member} other {# members}}"
 
@@ -767,7 +767,7 @@ msgid "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
 msgstr "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
 
 #: src/components/dms/components/GroupChatProfileCard.tsx:35
-#: src/components/dms/InitiateChatFlow.tsx:1179
+#: src/components/dms/InitiateChatFlow.tsx:1182
 msgid "{handle} can’t be added"
 msgstr "{handle} can’t be added"
 
@@ -775,7 +775,7 @@ msgstr "{handle} can’t be added"
 msgid "{handle} can't be messaged"
 msgstr ""
 
-#: src/components/dms/InitiateChatFlow.tsx:1152
+#: src/components/dms/InitiateChatFlow.tsx:1155
 msgid "{handle} can’t be messaged"
 msgstr "{handle} can’t be messaged"
 
@@ -1639,6 +1639,10 @@ msgstr "Account status by {authorName}"
 msgid "Account suspended"
 msgstr "Account suspended"
 
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:94
+msgid "Account suspension unchanged"
+msgstr "Account suspension unchanged"
+
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:32
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:18
 msgid "Account taken down"
@@ -1697,7 +1701,7 @@ msgstr "Active index {0} (from {1}), {2} user navigation events"
 msgid "Activity"
 msgstr "Activity"
 
-#: src/lib/hooks/useNotificationHandler.ts:238
+#: src/lib/hooks/useNotificationHandler.ts:272
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:105
 #: src/screens/Settings/NotificationSettings/index.tsx:228
 msgid "Activity from others"
@@ -1902,7 +1906,7 @@ msgstr ""
 
 #: src/components/PostControls/BookmarkButton.tsx:48
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:153
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:150
 msgid "Add to saved posts"
 msgstr ""
 
@@ -2446,12 +2450,12 @@ msgid "Appeal \"{0}\" label"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:43
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:44
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:73
 msgid "Appeal approved"
 msgstr "Appeal approved"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:49
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:46
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:77
 msgid "Appeal denied"
 msgstr "Appeal denied"
 
@@ -2464,9 +2468,14 @@ msgid "Appeal livestream suspension"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:53
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:47
 msgid "Appeal resolved"
 msgstr "Appeal resolved"
+
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:75
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:78
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:96
+msgid "Appeal reviewed"
+msgstr "Appeal reviewed"
 
 #: src/screens/ModerationInbox/Notice.tsx:404
 msgid "Appeal submitted"
@@ -2503,7 +2512,7 @@ msgid "Appeal this label"
 msgstr "Appeal this label"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:39
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:34
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:63
 msgid "Appeal under review"
 msgstr "Appeal under review"
 
@@ -2737,9 +2746,9 @@ msgstr "Awaiting review"
 #: src/components/dms/AddMembersFlow.tsx:359
 #: src/components/dms/AddMembersFlow.tsx:527
 #: src/components/dms/AddMembersFlow.tsx:533
-#: src/components/dms/InitiateChatFlow.tsx:677
-#: src/components/dms/InitiateChatFlow.tsx:895
-#: src/components/dms/InitiateChatFlow.tsx:902
+#: src/components/dms/InitiateChatFlow.tsx:680
+#: src/components/dms/InitiateChatFlow.tsx:898
+#: src/components/dms/InitiateChatFlow.tsx:905
 #: src/components/moderation/AppealForm.tsx:157
 #: src/components/moderation/AppealForm.tsx:158
 #: src/screens/Login/ChooseAccountForm.tsx:95
@@ -3542,7 +3551,7 @@ msgstr "Changing your password will sign you out. You’ll need to sign in again
 msgid "Channel"
 msgstr "Channel"
 
-#: src/lib/hooks/useNotificationHandler.ts:157
+#: src/lib/hooks/useNotificationHandler.ts:191
 #: src/Navigation.tsx:581
 #: src/view/shell/bottom-bar/BottomBar.tsx:246
 #: src/view/shell/desktop/LeftNav.tsx:761
@@ -3570,11 +3579,11 @@ msgstr "Chat invite link no longer available"
 msgid "Chat locked"
 msgstr "Chat locked"
 
-#: src/lib/hooks/useNotificationHandler.ts:170
+#: src/lib/hooks/useNotificationHandler.ts:204
 msgid "Chat messages - silent"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:161
+#: src/lib/hooks/useNotificationHandler.ts:195
 msgid "Chat messages - sound"
 msgstr ""
 
@@ -3892,7 +3901,7 @@ msgstr ""
 #: src/components/dms/AfterReportDialog.tsx:216
 #: src/components/dms/AfterReportDialog.tsx:221
 #: src/components/dms/EmojiPopup.android.tsx:59
-#: src/components/dms/InitiateChatFlow.tsx:702
+#: src/components/dms/InitiateChatFlow.tsx:705
 #: src/components/intents/GroupChatJoinDialog.tsx:251
 #: src/components/intents/GroupChatJoinDialog.tsx:286
 #: src/components/moderation/BlockDialog.tsx:328
@@ -3951,7 +3960,7 @@ msgid "Close image"
 msgstr ""
 
 #: src/components/Lightbox/Lightbox.web.tsx:75
-#: src/components/Lightbox/Lightbox.web.tsx:340
+#: src/components/Lightbox/Lightbox.web.tsx:337
 msgid "Close image viewer"
 msgstr ""
 
@@ -4246,7 +4255,7 @@ msgid "Continue thread..."
 msgstr ""
 
 #: src/components/dms/AddMembersFlow.tsx:324
-#: src/components/dms/InitiateChatFlow.tsx:630
+#: src/components/dms/InitiateChatFlow.tsx:633
 msgid "Continue to group name"
 msgstr "Continue to group name"
 
@@ -4340,8 +4349,8 @@ msgstr "Copy article AT URI"
 msgid "Copy at:// URI"
 msgstr ""
 
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:212
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:215
 msgid "Copy author DID"
 msgstr ""
 
@@ -4388,8 +4397,8 @@ msgid "Copy link to list"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:128
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:131
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
 msgid "Copy link to post"
 msgstr ""
 
@@ -4411,8 +4420,8 @@ msgstr "Copy livestream AT URI"
 msgid "Copy message text"
 msgstr ""
 
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:200
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:203
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
 msgid "Copy post at:// URI"
 msgstr ""
 
@@ -4626,7 +4635,7 @@ msgstr "cows pigs"
 #. Text on button to create a new Starter Pack
 #: src/components/dialogs/StarterPackDialog.tsx:107
 #: src/components/dialogs/StarterPackDialog.tsx:204
-#: src/components/dms/InitiateChatFlow.tsx:639
+#: src/components/dms/InitiateChatFlow.tsx:642
 #: src/components/StarterPack/ProfileStarterPacks.tsx:328
 msgid "Create"
 msgstr ""
@@ -4691,7 +4700,7 @@ msgstr ""
 msgid "Create another"
 msgstr ""
 
-#: src/components/dms/InitiateChatFlow.tsx:638
+#: src/components/dms/InitiateChatFlow.tsx:641
 msgid "Create group chat"
 msgstr "Create group chat"
 
@@ -5319,7 +5328,7 @@ msgid "Download chat data"
 msgstr "Download chat data"
 
 #: src/components/Lightbox/Lightbox.web.tsx:318
-#: src/components/Lightbox/Lightbox.web.tsx:330
+#: src/components/Lightbox/Lightbox.web.tsx:327
 msgid "Download image"
 msgstr "Download image"
 
@@ -5614,8 +5623,8 @@ msgstr ""
 
 #: src/components/dialogs/Embed.tsx:106
 #: src/components/dialogs/Embed.tsx:110
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:166
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:171
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:163
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:168
 msgid "Embed post"
 msgstr ""
 
@@ -6263,7 +6272,7 @@ msgstr ""
 msgid "Failed to save draft"
 msgstr ""
 
-#: src/components/Lightbox/Lightbox.web.tsx:325
+#: src/components/Lightbox/Lightbox.web.tsx:323
 msgid "Failed to save image"
 msgstr "Failed to save image"
 
@@ -7316,17 +7325,17 @@ msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
 msgstr "Group chats can only have a maximum of {0, plural, other {# people}}."
 
 #: src/components/dialogs/SearchablePeopleList.tsx:590
-#: src/components/dms/InitiateChatFlow.tsx:1081
+#: src/components/dms/InitiateChatFlow.tsx:1084
 msgid "Group is locked"
 msgstr "Group is locked"
 
 #: src/components/dms/InitiateChatFlow.tsx:310
-#: src/components/dms/InitiateChatFlow.tsx:737
+#: src/components/dms/InitiateChatFlow.tsx:740
 #: src/screens/Messages/ConversationSettings/prompts.tsx:42
 msgid "Group name"
 msgstr "Group name"
 
-#: src/components/dms/InitiateChatFlow.tsx:762
+#: src/components/dms/InitiateChatFlow.tsx:765
 #: src/screens/Messages/ConversationSettings/prompts.tsx:61
 msgid "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
 msgstr "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
@@ -7731,7 +7740,7 @@ msgstr ""
 #. Share menu item that turns the post into a picture to share or save
 #: src/components/Gallery/Storybook.tsx:339
 #: src/components/images/ImageLayoutGridItem.tsx:94
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:125
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:122
 msgid "Image"
 msgstr ""
 
@@ -7787,7 +7796,6 @@ msgstr "Image is unavailable."
 msgid "Image options"
 msgstr "Image options"
 
-#: src/components/Lightbox/Lightbox.web.tsx:322
 #: src/lib/media/save-image.ios.ts:32
 #: src/lib/media/save-image.ts:34
 msgid "Image saved"
@@ -8531,14 +8539,14 @@ msgstr "Liked by {0} and {1}"
 msgid "Liked by {likeCount, plural, one {# user} other {# users}}"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:182
+#: src/lib/hooks/useNotificationHandler.ts:216
 #: src/screens/Settings/NotificationSettings/index.tsx:162
 #: src/screens/Settings/NotificationSettings/index.tsx:317
 #: src/view/screens/Profile.tsx:273
 msgid "Likes"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:224
+#: src/lib/hooks/useNotificationHandler.ts:258
 #: src/screens/Settings/NotificationSettings/index.tsx:241
 #: src/screens/Settings/NotificationSettings/index.tsx:367
 msgid "Likes of your reposts"
@@ -9080,7 +9088,7 @@ msgstr "Members could not be added because you have blocked one of the selected 
 msgid "mentioned users"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:203
+#: src/lib/hooks/useNotificationHandler.ts:237
 #: src/screens/Settings/NotificationSettings/index.tsx:195
 #: src/screens/Settings/NotificationSettings/index.tsx:342
 msgid "Mentions"
@@ -9267,7 +9275,7 @@ msgstr ""
 msgid "Moderation tools"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:245
+#: src/lib/hooks/useNotificationHandler.ts:279
 msgid "Moderation updates"
 msgstr "Moderation updates"
 
@@ -9569,7 +9577,7 @@ msgstr ""
 msgid "New Feature"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:217
+#: src/lib/hooks/useNotificationHandler.ts:251
 #: src/screens/Settings/NotificationSettings/index.tsx:173
 #: src/screens/Settings/NotificationSettings/index.tsx:326
 msgid "New followers"
@@ -9582,8 +9590,8 @@ msgstr "New group chat"
 
 #. Button used to create a new group chat.
 #. Button used to create a new group chat.
-#: src/components/dms/InitiateChatFlow.tsx:937
-#: src/components/dms/InitiateChatFlow.tsx:971
+#: src/components/dms/InitiateChatFlow.tsx:940
+#: src/components/dms/InitiateChatFlow.tsx:974
 msgctxt "action"
 msgid "New group chat"
 msgstr "New group chat"
@@ -9696,7 +9704,7 @@ msgstr ""
 #: src/components/contacts/screens/ViewMatches.tsx:403
 #: src/components/contacts/screens/ViewMatches.tsx:418
 #: src/components/dms/AddMembersFlow.tsx:325
-#: src/components/dms/InitiateChatFlow.tsx:631
+#: src/components/dms/InitiateChatFlow.tsx:634
 #: src/screens/Login/ForgotPasswordForm.tsx:147
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
@@ -9957,7 +9965,7 @@ msgstr ""
 
 #: src/components/dialogs/SearchablePeopleList.tsx:275
 #: src/components/dms/AddMembersFlow.tsx:257
-#: src/components/dms/InitiateChatFlow.tsx:501
+#: src/components/dms/InitiateChatFlow.tsx:504
 #: src/components/ProgressGuide/FollowDialog.tsx:220
 msgid "No results"
 msgstr ""
@@ -10085,7 +10093,7 @@ msgstr ""
 msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
 msgstr "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
 
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:193
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:190
 msgid "Note: This post is only visible to logged-in users."
 msgstr ""
 
@@ -10169,7 +10177,7 @@ msgstr ""
 
 #: src/components/BotAccountAlert.tsx:52
 #: src/components/BotAccountAlert.tsx:57
-#: src/components/dms/InitiateChatFlow.tsx:870
+#: src/components/dms/InitiateChatFlow.tsx:873
 #: src/components/dms/MessageItem.tsx:758
 #: src/screens/Login/PasswordUpdatedForm.tsx:35
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:690
@@ -11339,7 +11347,7 @@ msgstr ""
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:77
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:74
 msgid "Post by @{0} on Bluesky"
 msgstr "Post by @{0} on Bluesky"
 
@@ -11499,15 +11507,15 @@ msgstr "Pressed {pressCount} times"
 msgid "Preview"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:39
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:68
 msgid "Previous appeal approved"
 msgstr "Previous appeal approved"
 
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:41
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:70
 msgid "Previous appeal denied"
 msgstr "Previous appeal denied"
 
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:42
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:71
 msgid "Previous appeal resolved"
 msgstr "Previous appeal resolved"
 
@@ -11713,7 +11721,7 @@ msgstr ""
 msgid "Quote posts disabled"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:210
+#: src/lib/hooks/useNotificationHandler.ts:244
 #: src/screens/Post/PostQuotes.tsx:33
 #: src/screens/Settings/NotificationSettings/index.tsx:206
 #: src/screens/Settings/NotificationSettings/index.tsx:349
@@ -12056,7 +12064,7 @@ msgstr ""
 
 #: src/components/PostControls/BookmarkButton.tsx:48
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:161
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:152
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:149
 #: src/screens/Bookmarks.tsx:254
 msgid "Remove from saved posts"
 msgstr ""
@@ -12275,7 +12283,7 @@ msgstr "Replied-to message, tap to scroll to it"
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:271
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:283
-#: src/lib/hooks/useNotificationHandler.ts:196
+#: src/lib/hooks/useNotificationHandler.ts:230
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:218
 #: src/screens/Settings/NotificationSettings/index.tsx:184
 #: src/screens/Settings/NotificationSettings/index.tsx:333
@@ -12556,7 +12564,7 @@ msgstr ""
 msgid "Reposted by you"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:189
+#: src/lib/hooks/useNotificationHandler.ts:223
 #: src/screens/Settings/NotificationSettings/index.tsx:217
 #: src/screens/Settings/NotificationSettings/index.tsx:358
 msgid "Reposts"
@@ -12570,7 +12578,7 @@ msgstr "Reposts Hidden"
 msgid "Reposts of this post"
 msgstr ""
 
-#: src/lib/hooks/useNotificationHandler.ts:231
+#: src/lib/hooks/useNotificationHandler.ts:265
 #: src/screens/Settings/NotificationSettings/index.tsx:254
 #: src/screens/Settings/NotificationSettings/index.tsx:376
 msgid "Reposts of your reposts"
@@ -12830,7 +12838,7 @@ msgstr "Sad GIFs"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:147
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:144
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
 #: src/features/liveNow/components/EditLiveDialog.tsx:206
@@ -12922,7 +12930,7 @@ msgid "Save your position in the Following feed between sessions. New posts wait
 msgstr "Save your position in the Following feed between sessions. New posts wait above you until you’re ready to view them."
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:142
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:139
 msgid "Saved"
 msgstr "Saved"
 
@@ -13261,7 +13269,7 @@ msgid "Select caption file (.vtt)"
 msgstr "Select caption file (.vtt)"
 
 #: src/components/dialogs/SearchablePeopleList.tsx:526
-#: src/components/dms/InitiateChatFlow.tsx:1016
+#: src/components/dms/InitiateChatFlow.tsx:1019
 msgid "Select chat \"{name}\""
 msgstr "Select chat \"{name}\""
 
@@ -13302,7 +13310,7 @@ msgstr ""
 msgid "Select GIF \"{0}\""
 msgstr ""
 
-#: src/components/dms/InitiateChatFlow.tsx:862
+#: src/components/dms/InitiateChatFlow.tsx:865
 msgid "Select group chat members"
 msgstr "Select group chat members"
 
@@ -13443,8 +13451,8 @@ msgstr ""
 
 #: src/components/atmosphere/useAtmosphereShareMenu.tsx:75
 #: src/components/atmosphere/useAtmosphereShareMenu.tsx:80
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:148
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:157
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:145
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:154
 msgid "Send via chat"
 msgstr "Send via chat"
 
@@ -13605,14 +13613,14 @@ msgstr "Share age range"
 msgid "Share anyway"
 msgstr ""
 
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:127
 #: src/features/postImage/PostImageScreen.tsx:325
 #: src/Navigation.tsx:330
 msgid "Share as image"
 msgstr "Share as image"
 
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:189
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:192
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:195
 msgid "Share author DID"
 msgstr ""
 
@@ -13650,8 +13658,8 @@ msgstr ""
 msgid "Share my profile"
 msgstr "Share my profile"
 
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:180
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:183
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:186
 msgid "Share post at:// URI"
 msgstr ""
 
@@ -13694,7 +13702,7 @@ msgstr "Share to {label}"
 msgid "Share to Instagram"
 msgstr "Share to Instagram"
 
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:114
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:111
 msgid "Share to Instagram Story"
 msgstr "Share to Instagram Story"
 
@@ -13711,8 +13719,8 @@ msgstr "Share to your Instagram Story"
 msgid "Share via..."
 msgstr ""
 
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:176
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:179
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:182
 msgid "Share via…"
 msgstr "Share via…"
 
@@ -14302,12 +14310,12 @@ msgstr ""
 msgid "Start adding people!"
 msgstr ""
 
-#: src/components/dms/InitiateChatFlow.tsx:863
+#: src/components/dms/InitiateChatFlow.tsx:866
 msgid "Start chat"
 msgstr "Start chat"
 
 #: src/components/dialogs/SearchablePeopleList.tsx:453
-#: src/components/dms/InitiateChatFlow.tsx:1120
+#: src/components/dms/InitiateChatFlow.tsx:1123
 msgid "Start chat with {displayName}"
 msgstr ""
 
@@ -14414,7 +14422,7 @@ msgid "Stored as part of a secure code for matching with others"
 msgstr ""
 
 #. Share menu tile with the Instagram logo that shares the post to an Instagram story
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:109
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:106
 msgid "Story"
 msgstr "Story"
 
@@ -14545,7 +14553,7 @@ msgid "Successfully verified"
 msgstr ""
 
 #: src/components/dms/AddMembersFlow.tsx:243
-#: src/components/dms/InitiateChatFlow.tsx:462
+#: src/components/dms/InitiateChatFlow.tsx:464
 msgid "Suggested"
 msgstr "Suggested"
 
@@ -15261,7 +15269,7 @@ msgid "This account has been marked as automated by its owner."
 msgstr "This account has been marked as automated by its owner."
 
 #: src/components/dms/components/GroupChatProfileCard.tsx:34
-#: src/components/dms/InitiateChatFlow.tsx:1178
+#: src/components/dms/InitiateChatFlow.tsx:1181
 msgid "This account has blocked you and can’t be added."
 msgstr "This account has blocked you and can’t be added."
 
@@ -15547,7 +15555,7 @@ msgstr ""
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
 msgstr ""
 
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:82
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:79
 msgid "This post is only visible to logged-in users."
 msgstr ""
 
@@ -16340,7 +16348,7 @@ msgstr ""
 msgid "Update your location"
 msgstr "Update your location"
 
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:67
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:124
 msgid "Updated"
 msgstr "Updated"
 
@@ -17674,7 +17682,7 @@ msgstr ""
 msgid "You can appeal once per decision. A different moderator will review the appeal."
 msgstr "You can appeal once per decision. A different moderator will review the appeal."
 
-#: src/lib/hooks/useNotificationHandler.ts:158
+#: src/lib/hooks/useNotificationHandler.ts:192
 msgid "You can choose whether chat notifications have sound in the chat settings within the app"
 msgstr ""
 
@@ -17781,7 +17789,7 @@ msgid "You have been previously removed from this group and can’t join it usin
 msgstr "You have been previously removed from this group and can’t join it using this link."
 
 #: src/components/dms/components/GroupChatProfileCard.tsx:32
-#: src/components/dms/InitiateChatFlow.tsx:1176
+#: src/components/dms/InitiateChatFlow.tsx:1179
 msgid "You have blocked this account and can’t add them."
 msgstr "You have blocked this account and can’t add them."
 
@@ -18202,7 +18210,7 @@ msgid "Your account is not yet old enough to upload videos. Please try again lat
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:57
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:23
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:29
 msgid "Your account is suspended"
 msgstr "Your account is suspended"
 
@@ -18212,7 +18220,7 @@ msgstr "Your account is suspended on Bluesky. See your notices for details and a
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:78
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
-#: src/screens/ModerationInbox/components/YourAccountRow.tsx:25
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:31
 msgid "Your account is temporarily suspended"
 msgstr "Your account is temporarily suspended"
 
@@ -18220,7 +18228,7 @@ msgstr "Your account is temporarily suspended"
 msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
 msgstr "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
 
-#: src/components/dms/InitiateChatFlow.tsx:868
+#: src/components/dms/InitiateChatFlow.tsx:871
 msgid "Your account is too new"
 msgstr "Your account is too new"
 
@@ -18228,7 +18236,7 @@ msgstr "Your account is too new"
 msgid "Your account may be suspended or at risk of suspension"
 msgstr "Your account may be suspended or at risk of suspension"
 
-#: src/components/dms/InitiateChatFlow.tsx:869
+#: src/components/dms/InitiateChatFlow.tsx:872
 msgid "Your account must be at least 7 days old to create a new group chat."
 msgstr "Your account must be at least 7 days old to create a new group chat."
 
@@ -18246,6 +18254,7 @@ msgid "Your account was found to be in violation of the <0>Bluesky Social Terms 
 msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:89
 msgid "Your account was restored"
 msgstr "Your account was restored"
 
@@ -18297,6 +18306,7 @@ msgid "Your content was removed"
 msgstr "Your content was removed"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:57
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:92
 msgid "Your content was restored"
 msgstr "Your content was restored"
 
@@ -18441,6 +18451,10 @@ msgstr "Your pronouns show next to your handle on your profile."
 #: src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx:124
 msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
+
+#: src/screens/ModerationInbox/components/YourAccountRow.tsx:91
+msgid "Your removed post has been restored"
+msgstr "Your removed post has been restored"
 
 #: src/view/com/composer/Composer.tsx:1294
 msgid "Your reply was sent"
